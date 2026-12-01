@@ -76,6 +76,8 @@ Co-authored with [Matteo Crosignani](http://matteocrosignani.com/) and [Miguel F
 We describe the evolution of balance sheets of monetary financial institutions (MFI) in Portugal before, during, and after the sovereign debt crisis of the late 2000’s. We account for several dimensions of heterogeneity including size, type, and nationality. We find that the Portuguese MFI sector rapidly expanded and increased its leverage before and during the crisis until 2012, after which it started a long deleveraging process. Many of the major aggregates, such as lending and deposits, follow this pattern. We observe a steady rise of non-traditional banking activities on both sides of the balance sheet of domestic institutions. The crisis weakened the international integration of the Portuguese financial sector, as domestic banks became less exposed to international counterparties. Finally, the Eurosystem and the Portuguese government have become relevant sources of funding as a result of the recent unprecedented monetary and fiscal interventions in the domestic financial system.
 </details>
 
+<br>
+
 [**The inversion of the yield curve and its information content in the euro area and the United States**](https://www.ecb.europa.eu/press/economic-bulletin/focus/2023/html/ecb.ebbox202307_02~78906aa989.en.html) <br>
 **European Central Bank Economic Bulletin Boxes**, vol. 7., 2023 <br>
 Co-authored with [Peter McQuade](https://www.ecb.europa.eu/pub/research/authors/profiles/peter-mcquade.en.html), [Ine Van Robays](https://www.ecb.europa.eu/pub/research/authors/profiles/ine-van-robays.en.html), and [Andreea Liliana Vladu](https://www.ecb.europa.eu/pub/research/authors/profiles/andreea-liliana-vladu.en.html)
@@ -84,12 +86,16 @@ Co-authored with [Peter McQuade](https://www.ecb.europa.eu/pub/research/authors/
 This box highlights the recent inversion of the euro area and US yield curves and considers its information content for the future state of these economies. The slope of the yield curve is currently negative and the most steeply inverted it has been in decades for both the euro area and the United States. Among other factors, a negative slope may reflect investors’ expectations that the macroeconomic outlook will worsen, inflation will decline and longer-term yields will be lower as growth slows. In the past, the slope has typically had statistical predictive power for economic downturns. Recent estimates based on this indicator point to a high probability of a recession in the next 12 months in both jurisdictions. However, estimated recession probabilities are considerably lower when the models include information from additional financial indicators and oil prices, and when they account for the yield impact of the balance sheet policies of central banks. The analysis therefore highlights that a simple translation of the current historically negative yield curve slopes into a high recession probability would be an incomplete assessment.
 </details>
 
+<br>
+
 **Using the SPF to identify supply and demand factors affecting estimated inflation risk premia in market-based measures of inflation compensation**, Box 2 in [**A look back at 25 years of the ECB Survey of Professional Forecasters**](https://www.ecb.europa.eu/pub/pdf/scpops/ecb.op364~8a27dcb996.en.pdf) <br>
 **European Central Bank Occasional Paper Series**, No 364, 2024 <br>
 <details>
 <summary>Abstract</summary>
 According to economic theory, positive (negative) inflation risk premia emerge when market participants expect a future macroeconomic environment to be primarily dominated by supply-side (demand-side) shocks. This box infers such dominance from the expected co-movement between future inflation and GDP growth in the individual SPF survey responses and finds that movements in the survey-based measures have behaved similarly to model-based estimates of inflation risk premia.
 </details>
+
+<br>
 
 [**Narratives and risks: a quantitative toolkit to evaluate scenarios applied to the Middle East conflict**](https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_01~63d20abac5.en.html) <br>
 **European Central Bank Economic Bulletin Boxes**, vol. 7., 2026 <br>
