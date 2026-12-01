@@ -90,3 +90,11 @@ This box highlights the recent inversion of the euro area and US yield curves an
 <summary>Abstract</summary>
 According to economic theory, positive (negative) inflation risk premia emerge when market participants expect a future macroeconomic environment to be primarily dominated by supply-side (demand-side) shocks. This box infers such dominance from the expected co-movement between future inflation and GDP growth in the individual SPF survey responses and finds that movements in the survey-based measures have behaved similarly to model-based estimates of inflation risk premia.
 </details>
+
+[**Narratives and risks: a quantitative toolkit to evaluate scenarios applied to the Middle East conflict**](https://www.ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_01~63d20abac5.en.html) <br>
+**European Central Bank Economic Bulletin Boxes**, vol. 7., 2026 <br>
+Co-authored with [Niccolò Battistini](https://www.ecb.europa.eu/pub/research/authors/profiles/niccolo-battistini.en.html) and [Mohammed Chahad](https://www.ecb.europa.eu/pub/research/authors/profiles/mohammed-chahad.en.html)
+<details>
+<summary>Abstract</summary>
+This box introduces a quantitative framework to evaluate the alternative scenarios around the Eurosystem/ECB staff baseline projections, focusing on assessing the plausibility of their economic impact. As is typical in a policy context, the baseline projections are assumed to represent the most likely outcome within the set of possible future outcomes, conditional on the current state of the economy and a set of technical assumptions. To highlight the uncertainty around the baseline, these projections are often accompanied by alternative scenarios which explore the macroeconomic implications of policy-relevant economic narratives (European Central Bank, 2025). As stressed in Cordova-Pozo and Rouwette (2023), however, the literature assessing scenario relevance remains limited. This box proposes a methodology aimed at partially closing this gap by evaluating scenarios, with a focus on the plausibility of their macroeconomic outcomes compared with empirical patterns.
+</details>
